@@ -11,4 +11,8 @@ Before releasing a new version of GPathFinder, the following checklist has to be
 2. Default parameters page
 3. Introduce new version data in home page
 4. Mark with "NEW" the relevant changes
+.. image:: data/new.jpeg
+    :align: left
+    :height: 30px
+    :alt: NEW!
 
