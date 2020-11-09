@@ -1,5 +1,6 @@
 Before releasing a new version of GPathFinder, the following checklist has to be filled:
 
+* Change version number on gpath/__init__.py file
 * Benchmark of 40 systems with clashes and compare with previous version
 * Benchamrk of 20 systems with clashes + vina and compare with previous version
 * Test case 6mq6 and compare results
