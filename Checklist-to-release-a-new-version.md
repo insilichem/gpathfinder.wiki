@@ -18,8 +18,8 @@ meta.yaml files
     :height: 30px
     :alt: NEW!
 
-* Generate the new build packages with:
-1. conda build . -c omnia -c conda-forge -c bioconda -c josan_bcn
+* Generate the new conda packages with:
+1. conda build --python=2.7 -c omnia -c conda-forge -c bioconda -c josan_bcn "./conda-bld/" .
 2. conda convert --platform all /path/to/tar.bz2 -o /path/to/output_folder
 3. anaconda login (with user josan_bcn)
 4. anaconda upload /path/to/tar.bz2  (both for linux and osx)
