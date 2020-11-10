@@ -1,6 +1,7 @@
 Before releasing a new version of GPathFinder, the following checklist has to be filled:
 
-* Change version number on gpath/__init__.py file
+* Change version number on gpath/__init__.py and /conda-recipe/
+meta.yaml files
 * Benchmark of 40 systems with clashes and compare with previous version
 * Benchamrk of 20 systems with clashes + vina and compare with previous version
 * Test case 6mq6 and compare results
@@ -17,3 +18,8 @@ Before releasing a new version of GPathFinder, the following checklist has to be
     :height: 30px
     :alt: NEW!
 
+* Generate the new build packages with:
+1. conda build . -c omnia -c conda-forge -c bioconda -c josan_bcn
+2. conda convert --platform all /path/to/tar.bz2 -o /path/to/output_folder
+3. anaconda login (with user josan_bcn)
+4. anaconda upload /path/to/tar.bz2  (both for linux and osx)
